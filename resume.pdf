@@ -1,90 +1,498 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/Producer (pypdf)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 9 0 R
 >>
 endobj
 4 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (mailto:vashistha.harshit2002@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 336.0979 766.114 361.6857 777.874 ] /Subtype /Link /Type /Annot
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 10 0 R 11 0 R 12 0 R ]
 >>
 endobj
 5 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/harshit-vashistha/)
->> /Border [ 0 0 0 ] /Rect [ 369.6825 766.114 406.7265 777.874 ] /Subtype /Link /Type /Annot
+/Length 10072
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 48.51969 777.874 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL 144.1181 0 Td (HARSHIT VASHISTHA) Tj T* -144.1181 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 764.374 cm
+q
+.101961 .337255 .690196 RG
+n 268.331 2.475 m 293.9188 2.475 l S
+n 301.9156 2.475 m 338.9596 2.475 l S
+n 346.9564 2.475 m 377.454 2.475 l S
+BT 1 0 0 1 0 3.7 Tm 120.7822 0 Td 13.5 TL /F2 9.8 Tf .066667 .066667 .066667 rg (AI Engineer) Tj /F1 9.8 Tf ( | +91 91939-63930 | ) Tj .101961 .337255 .690196 rg (Gmail) Tj .066667 .066667 .066667 rg ( | ) Tj .101961 .337255 .690196 rg (LinkedIn) Tj .066667 .066667 .066667 rg ( | ) Tj .101961 .337255 .690196 rg (GitHub) Tj T* -120.7822 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 745.374 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 742.774 cm
+q
+.6 w
+1 J
+.066667 .066667 .066667 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 690.374 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 40.6 Tm /F1 9.8 Tf 12.6 TL -0.064399 Tw (AI Engineer with 2+ years of experience building agentic AI systems, RAG pipelines and LLM-powered applications) Tj T* 0 Tw (for client platforms. Hands-on with multi-agent orchestration in LangGraph, MCP tool integration, AI voice) Tj T* (automation and production ML models, taking solutions from prototype to production. Microsoft Certified Azure AI) Tj T* (Engineer Associate.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 671.374 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (WORK EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 668.774 cm
+q
+.6 w
+1 J
+.066667 .066667 .066667 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 652.174 cm
+q
+BT 1 0 0 1 0 2.6 Tm 12.6 TL /F2 9.8 Tf .066667 .066667 .066667 rg (AI Engineer \227 Netsmartz ) Tj /F1 10 Tf (| 2024 \226 Nov 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 626.974 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 17.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 626.974 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 15.4 Tm /F1 9.8 Tf 12.6 TL (Built and shipped LLM-powered features for client platforms end to end, writing the integration, prompt logic and) Tj T* (evaluation code through to production.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 601.274 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 17.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 601.274 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 15.4 Tm /F1 9.8 Tf 12.6 TL (Built multi-agent systems in LangGraph with multi-step tool calling over MCP servers, response grading and) Tj T* (Redis-backed conversation memory.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 575.574 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 17.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 575.574 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 15.4 Tm /F1 9.8 Tf 12.6 TL (Implemented RAG pipelines with Pinecone and Chroma, coding embedding, hybrid search, reranking and) Tj T* (answer-grading steps to keep responses grounded and reduce hallucinations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 549.874 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 17.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 549.874 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 15.4 Tm /F1 9.8 Tf 12.6 TL (Developed a unified model-routing layer across OpenAI and Azure OpenAI, and deployed AI services with) Tj T* (FastAPI, Redis and Docker.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 530.874 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 528.274 cm
+q
+.6 w
+1 J
+.066667 .066667 .066667 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 511.674 cm
+q
+BT 1 0 0 1 0 2.6 Tm 12.6 TL /F2 9.8 Tf .066667 .066667 .066667 rg (Enerfrog SQL Chatbot \226 Multi-Agent Text-to-SQL Assistant ) Tj /F1 10 Tf (\(Client\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 486.474 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 17.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 486.474 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 15.4 Tm /F1 9.8 Tf 12.6 TL (Built a LangGraph multi-agent chatbot, using a supervisor and orchestrator design, that answers business) Tj T* (questions from a 15-table PostgreSQL database, achieving 95% answer accuracy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 448.174 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 29.8 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 448.174 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 28 Tm /F1 9.8 Tf 12.6 TL (Designed the orchestration layer: a main agent performs intent and entity extraction over the query and) Tj T* (conversation history, builds a shared state, and dynamically routes it to specialised agents based on the data) Tj T* (needed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 422.474 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 17.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 422.474 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 15.4 Tm /F1 9.8 Tf 12.6 TL (Grounded every response with record-level citations \(unique IDs from the source tables\), making answers) Tj T* (traceable, verifiable and resistant to hallucination.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 409.374 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 4.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 409.374 cm
+q
+BT 1 0 0 1 0 2.8 Tm 12.6 TL /F2 9.8 Tf .066667 .066667 .066667 rg (Tech Stack:) Tj /F1 9.8 Tf ( Python, FastAPI, LangGraph, OpenAI, Gemini, MCP, PostgreSQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 392.774 cm
+q
+BT 1 0 0 1 0 2.6 Tm 12.6 TL /F2 9.8 Tf .066667 .066667 .066667 rg (Steadywell OS \226 AI Calling & Scheduling Automation ) Tj /F1 10 Tf (\(Client\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 367.574 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 17.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 367.574 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 15.4 Tm /F1 9.8 Tf 12.6 TL (Built an AI voice agent that autonomously calls to book, confirm and reschedule appointments, using OpenAI,) Tj T* (VAPI and Retell AI.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 341.874 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 17.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 341.874 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 15.4 Tm /F1 9.8 Tf 12.6 TL (Created event-driven pipelines triggering AI calls from scheduling events, handling 2,000+ calls per month;) Tj T* (classified call outcomes to drive automated follow-ups, reducing manual workflow by ~80%.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 328.774 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 4.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 328.774 cm
+q
+BT 1 0 0 1 0 2.8 Tm 12.6 TL /F2 9.8 Tf .066667 .066667 .066667 rg (Tech Stack:) Tj /F1 9.8 Tf ( Python, FastAPI, PostgreSQL, OpenAI, VAPI, Retell AI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 312.174 cm
+q
+BT 1 0 0 1 0 2.6 Tm 12.6 TL /F2 9.8 Tf .066667 .066667 .066667 rg (Dyre ID \226 Pet Health Prediction Platform ) Tj /F1 10 Tf (\(Client\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 286.974 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 17.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 286.974 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 15.4 Tm /F1 9.8 Tf 12.6 TL (Built ML models, now in production use by the client, predicting the top 10 likely health conditions for dogs and) Tj T* (cats ranked by risk level, with 92% top-10 accuracy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 261.274 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 17.2 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 261.274 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 15.4 Tm /F1 9.8 Tf 12.6 TL (Processed 200,000+ veterinary and behavioral records, engineering 30+ features through preprocessing and) Tj T* (EDA; validated predictions with veterinary experts before deployment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 248.174 cm
+BT /F1 7 Tf 8.4 TL ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 4.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 248.174 cm
+q
+BT 1 0 0 1 0 2.8 Tm 12.6 TL /F2 9.8 Tf .066667 .066667 .066667 rg (Tech Stack:) Tj /F1 9.8 Tf ( Python, TensorFlow, Scikit-Learn, Pandas) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 229.174 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 226.574 cm
+q
+.6 w
+1 J
+.066667 .066667 .066667 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 199.374 cm
+q
+BT 1 0 0 1 0 15.4 Tm 12.6 TL /F2 9.8 Tf .066667 .066667 .066667 rg (GenAI & Agents:) Tj /F1 9.8 Tf ( LangGraph, Multi-Agent Systems, Agentic AI, RAG, MCP, Prompt Engineering, LLM Evaluation,) Tj T* (AI Voice Agents \(VAPI, Retell AI\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 174.174 cm
+q
+BT 1 0 0 1 0 15.4 Tm 12.6 TL /F2 9.8 Tf .066667 .066667 .066667 rg (LLMs, Vector & Graph DBs:) Tj /F1 9.8 Tf ( OpenAI, Azure OpenAI, Gemini, OpenRouter, Groq, Cerebras, Pinecone, Chroma,) Tj T* (Weaviate, Neo4j, Kuzu) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 161.574 cm
+q
+BT 1 0 0 1 0 2.8 Tm 12.6 TL /F2 9.8 Tf .066667 .066667 .066667 rg (ML:) Tj /F1 9.8 Tf ( TensorFlow, Scikit-Learn, Pandas, NumPy, Feature Engineering, EDA) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 148.974 cm
+q
+BT 1 0 0 1 0 2.8 Tm 12.6 TL /F2 9.8 Tf .066667 .066667 .066667 rg (Engineering & Cloud:) Tj /F1 9.8 Tf ( Python, SQL, FastAPI, PostgreSQL, Redis, Docker, Azure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 129.974 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (CERTIFICATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 127.374 cm
+q
+.6 w
+1 J
+.066667 .066667 .066667 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 112.774 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.8 Tm /F1 9.8 Tf 12.6 TL (Microsoft Certified: Azure AI Engineer Associate \(AI-102\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 93.77402 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 91.17402 cm
+q
+.6 w
+1 J
+.066667 .066667 .066667 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 76.57402 cm
+q
+BT 1 0 0 1 0 2.8 Tm 12.6 TL /F2 9.8 Tf .066667 .066667 .066667 rg (B.Tech, Computer Science) Tj /F1 9.8 Tf ( \227 Jaypee University of Information Technology, Solan | 2020 \226 2024 | CGPA: 8.3) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 6 0 obj
 <<
-/Annots [ 4 0 R 5 0 R ] /Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/F1 7 0 R
+/F2 8 0 R
 >>
 endobj
 7 0 obj
 <<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Author (Harshit Vashistha) /CreationDate (D:20261029210331+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261029210331+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Harshit Vashistha - AI Engineer Resume) /Trapped /False
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
 >>
 endobj
 10 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3121
+/A <<
+/S /URI
+/Type /Action
+/URI (mailto\072vashistha\056harshit2002\100gmail\056com)
 >>
-stream
-Gau`V?$"`@&q/*0ka/*8)ph%548VE"Yt8oO)NqeCatI6Z#-B22,)tq8Q.k,EccepH3$sbH\oq<n5`DRQqK/@Ye&%strbVPJ)\B\cd_F\nA3702,.h?-BK;j0o%B@BFuHW^Ye'P42l(o;D[lO`gkKaL<Y,6,FS@Y!5Jr_/@0Q6+Yi(Vl;AL68^YS-V[QRIE03<7;3]^W<:7(TuKU9[KFS(`^J(!mpeD).%Ac7Y(qj,h!=RBR3Fpf+'ZJ+][e*W=K)la9fIe#$8B@+-!r;kJZFo#ANW,9!q]@Y4iqm=/3[U\?d1Y<0%%P4O.)jEhZmBUU%eNW@qbA'&TN`dt]m],*Ch%-W=gAYNadEuW"PAooCSB#sU$C:%e,Pjm5LA5EmgV[X,4`%TH7?9L:=Z,52^c^M5qLRHP1X3T%R]iSs$(19YIfN0?>6:[2bW(oP7uc=[*jFDAP=LO,B4n"2s5qN"O^6#m(Nt.IM]qO!/jMp]RN\?L&4j9W%R);*%nmMc4FC@P=jQH8!7l>CV&;/Lc!I;2*7FD$0,!L"P8eOKd?_*u+`TsKYDC4?%p_qsWTUItE(t/n6g;.7)j>+_H&slHHuq];(NCPg,fIP7c":V58DNd'YD>W0n$u,<,#!#q[^>QT&X2OuJ>C8!&g)bEU/OaI1du*/';WA7RbB6Jf\Q$b`d09.6CP/uI1il"e"F&;S>6][/k`o:6Q0^)2o9W]DYJs`;?Z-2[E^09X45ZAcXmlI(&+sTafa/p'B,j8eT;Oa5`M$qDBfWQV&M!IoA!Fni_%Xda3qTjYj'Qe2!-K!(bWH`8eU*/9QKI^U"/J`Fb]N1+4&inj?N7Xq/l194K2`'2u(.BG1X"cI/5pOd,CJ7m)*Os/f^cb+1OuG(<`m\d%%5GiTM4K!WmpM4dsDR6$QCKLXWSaB"aUup!mT*6HQ5oAG6O&7i-?`^Lqb'[<mtbl9Sg%Xj-qK3-p3^Q9+r-N>G$25@(HPPDEKIrB8h**-WS(n^=)bfTRd\jG*,9*KhY',l(mYU4AdY$2=u$;j2V^EXd64,$f-T,ZFpi>.3NT4qKfVFTPEP\;X>[\?3u-pbjlak;(prc5/DFG"$idO7="P"mdFp(+8$K.(b/J3F@&'o9-Z2=C;]?>7;VT%n+(4i;@K-MmDKMSR8[+O7T88jRW@HLElKr9`'0s\*sp[GqqjZ#-=MM<]QBLQ[GXd2/'>0N'/F!,h(Qtho@:\^?]kV-HN<$Ne[Zj;)*RFJS#Bn!k^o>Y*<D4,Z6@NmVW#Gl?].dcRS.#L3_nYR-<n<eq;7&^Yun'gr(TMNM^H9DSeu6FaUVdj>/*q$%7bW#kh>[1WjJc2"[%JO*n34U--t/JpP4_>QFD^-#ti_E1J'HVIP/kM5rVKh0SkI%r:h8r8YE2Ge'b\fGTq;W-31Kg:#P4;4K!WO&8ELC%;'/$,tu%O@F`G1pr<"!A=1TZ7/4@%76oP-'I6P?1kok)J`cmGklD>FTsuKU`MT@8lf^Bm?0#bFi-*9Cf$R6nt@=g<2:ngE#$X0ar)!r4Rq!aBo/>#E)V>i5>gKC<9QhZ;V\LWIMl2<PjHi]1`)!Ra':p;@^s>hN^RqI*ktRlLY_.HXLRJk0lsCo8dFhO3ad!8kGlD+Zhf45*?8ZCj]O9s.Z*jp/"3VI_i6W(LZT:>JB1\iWd5"H8Z#6aEf6\/DDVS3Xmg'l+;/VeKOmrp2b4]4Gf-'%&etNgVCFXfOQ78oDF51aWcm$X,#SuG-^>Al&]^T`pCbHTC2o%8VESBsAQo1@QplQ8RAp=gj#fcumB"m&HRH?X6^3*d;./WT+\%k2YF<0</93mfPaX4b+Bq*iVT2gD.5rRtNM5VuO-5Ef%7EQa/a+`:4KQ?]C/BOj'(Vq6cdW+Y.0?ojlC\J*X^Q[Mr&$St7KTU+Yqu6IO:;,>O=[rSTnPl@qtg3PeU/l+l3L99HDs>pf*!H`n3Tp[$lUEIqmlUX_c!D1#"`&jc;r\(mecWr@C-RlauHHg?dJiWZ:aeFdB7EX.q70!oq.n#03PFO"C(MB1.!jU#$6L&&8;3/;cKZ1m7SV*<<41JH#\pYP4:2,/Lgc2<i:Kof?c'PMNn$tE74KOF/]]i9e.Jo]44&k2.!RlO2&^iB@?9V.%@9i_e\MP,\(c+##2'VSRsM+PaC_<=PjJKDW!j0_.g8[X]O1h-m?b1:i:a:Bq*FFs67C-N?P6c.fulie172nQ`#-F_Y;#d1QD%sGGQ^-%;H>Nk0pGgYHRFI?#Joq60ie2e=<9#olr;r1AV,1\YHt]:O^TL6s7$$n=*^%5OWh9/,d]'FBm6CB>-Er"(TXk8+Wf<oh2CM%%a2s=0c!W/!g%a+eg$sAuWnCU1ut8W)CR@p/JBD3&>@28J*BfqVF(7I;Y"]6(9AX3t/%iKNKW!FXTVjW&c$A78+eMaYi=7W*sG:U%;M`gr.,A3"e3aVs*]:XO[Ks4;KOZ<cF&IC)PI35u)t`R47=`P&K!4-Xs<FW@!0:cPkIDQSr_1g9Q"M'Y$SDk.C#XamnRR\j8'cdc;5[foibO9%NYK*`_NIi6&B$M3>\)nC2SiHO*8*jTF7IZ/h('3(Uf<LbqqlH.SX(c8^aPboD1F8HiJ[<;Q**k.rClE\]iW0HH3d[!4g+bpkQ.^n@M:XS-7g4Zl^(kF(j*>Y]B*mfhsY:i[()j[Xfsrm;p>-93QI;sNP0H*qR^9MBWOePHc@BMps[fG/e<s&ms>Adp`Ih%@RTdK7c+`9TX0$s&;BIHI]tjLcVa$9EWWT8R_1hsZB`V]YU->dXQ@>`6RfL3e0f04Tb$oB(6AmsGpHq1F=!F?AF`(S*c0oKN5B<cA.3[9I.pT$?]Vn'BDrCJKNX(0-FSdetj"CKB'mh@48U7qi,,F6ng,o`H8`e_.V^S*jK>ZDMc!G_Ot(Poa1]*+l&;jErt9$X-_/5CTQH8[d)$4l*95PO.l/1+Mb\?ute.a8E-!kPXuNo6h1iBSqtnWPT=d[T[IiW=+X+nL&rV"k0nhW5<ZD3:sWLjR^ub1iFqAg>F;s\`,9-m-7(jh^=H`&\pK:NB!h3Tr345WjsU^BH!mLK5%9_fg=YU25jq,HkqnEF[4-?47qtE^<u^d5'i4JVL?LYo^%&6E7V#~>endstream
+/Border [ 0 0 0 ]
+/Rect [ 316.8507 766.114 342.4385 777.874 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056linkedin\056com\057in\057harshit\055vashistha\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 350.4353 766.114 387.4793 777.874 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 395.47609 766.114 425.97369 777.874 ]
+/A <<
+/Type /Action
+/S /URI
+/URI (https\072\057\057github\056com\057ns\055harshit\055vashistha\0552347)
+>>
+>>
 endobj
 xref
-0 11
+0 13
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000509 00000 n 
-0000000705 00000 n 
-0000000933 00000 n 
-0000001001 00000 n 
-0000001310 00000 n 
-0000001369 00000 n 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000178 00000 n 
+0000000410 00000 n 
+0000010535 00000 n 
+0000010576 00000 n 
+0000010683 00000 n 
+0000010795 00000 n 
+0000010816 00000 n 
+0000011017 00000 n 
+0000011241 00000 n 
 trailer
 <<
-/ID 
-[<e69f66d8bb9ce3f0c4a215912a517748><e69f66d8bb9ce3f0c4a215912a517748>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 11
+/Size 13
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-4582
+11462
 %%EOF
