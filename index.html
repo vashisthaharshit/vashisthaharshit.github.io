@@ -179,6 +179,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .bring p{font-size:15px;color:var(--body)}
 
 footer .links{display:flex;flex-wrap:wrap;gap:18px}
+.code-link{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;min-height:44px;font-weight:600;font-size:15px}
 
 @media print{
   .site-header,.filters,.skip,.btns{display:none}
@@ -339,6 +340,20 @@ footer .links{display:flex;flex-wrap:wrap;gap:18px}
             <p><strong>Context selection and answer grading.</strong> A reranking step scores the retrieved passages against the question before the most relevant context is passed to the LLM. The answer is graded against the retrieved context before it is returned.</p>
           </div>
           <div class="chips"><span class="chip">Python</span><span class="chip">RAG</span><span class="chip">Vector search</span><span class="chip">Reranking</span></div>
+          <a class="code-link" href="https://github.com/ns-harshit-vashistha-2347/lumen" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>View code on GitHub →</a>
+        </article>
+
+        <!-- AI-Hub -->
+        <article class="card reveal" data-tags="agents">
+          <div class="kicker">PERSONAL PROJECT · AGENTS</div>
+          <h3>AI-Hub<small>One local workspace for running coding agents</small></h3>
+          <div class="case-details">
+            <p><strong>Agents in one place.</strong> A local web app that runs Claude Code and OpenAI's Codex CLI from a single interface, using the accounts you're already signed in to, with no API key needed. It detects installed agents automatically and shows their real model lists, effort levels, plan usage and credits.</p>
+            <p><strong>Safe, switchable runs.</strong> Every run gets its own git worktree and branch, so the main code is never touched. A supervised mode asks for approval of each edit or command, and you can keep or discard a run's changes with one click. You can switch model, effort or agent mid-task, with a readable summary handed from one agent to the next.</p>
+            <p><strong>Every run measured.</strong> A live activity feed shows messages and tool calls, alongside cost, time and tokens for each turn. After every turn it runs your test command, counts the lines changed and shows the result in a side-by-side Monaco diff view.</p>
+          </div>
+          <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">SQLite</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">WebSockets</span><span class="chip">Git worktrees</span></div>
+          <a class="code-link" href="https://github.com/vashisthaharshit/AI-hub" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>View code on GitHub →</a>
         </article>
 
         <!-- Lesson-video pipeline -->
